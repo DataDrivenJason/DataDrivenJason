@@ -17,8 +17,9 @@
 
 ## 🏥 Featured Clinical Data Projects
 
-| **Interactive Stroke Regression Visualizer** | **[View Live Demo](https://datadrivenjason.github.io/interactive-stroke-regression)** |
-| Interactive linear regression showing NIHSS baseline stroke severity → mRS functional outcomes. Click to animate data appearing on scatter plot. R²=0.745. | [Repository](https://github.com/DataDrivenJason/interactive-stroke-regression) |
+| **Interactive Stroke Regression Visualizer** | 
+| [![Preview](path/to/preview-image.png)](https://datadrivenjason.github.io/interactive-stroke-regression) |
+| Click image to explore interactive visualization. NIHSS → mRS outcomes. |
 
 | **Clinical Trial Dropout Analysis** | **Patient Risk Stratification** |
 |---|---|
