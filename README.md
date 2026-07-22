@@ -18,7 +18,7 @@
 ## 🏥 Featured Clinical Data Projects
 
 | **Interactive Stroke Regression Visualizer** | 
-| [View Live Demo](https://datadrivenjason.github.io/interactive-stroke-regression){:target="_blank"} |
+| [View Live Demo](https://datadrivenjason.github.io/interactive-stroke-regression)|
 
 | **Clinical Trial Dropout Analysis** | **Patient Risk Stratification** |
 |---|---|
