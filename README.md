@@ -18,8 +18,7 @@
 ## 🏥 Featured Clinical Data Projects
 
 | **Interactive Stroke Regression Visualizer** | 
-| [![Preview](path/to/preview-image.png)](https://datadrivenjason.github.io/interactive-stroke-regression) |
-| Click image to explore interactive visualization. NIHSS → mRS outcomes. |
+| [View Live Demo](https://datadrivenjason.github.io/interactive-stroke-regression){:target="_blank"} |
 
 | **Clinical Trial Dropout Analysis** | **Patient Risk Stratification** |
 |---|---|
