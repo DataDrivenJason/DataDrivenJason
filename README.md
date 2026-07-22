@@ -10,7 +10,7 @@
 
 ## 📊 About Me
 
-| **M.Sc. Economics & Data Analytics** \| **Clinical Data Specialist**<br><br>I specialize in the intersection of **health economics**, **clinical science**, and **rigorous statistical modeling**. My work transforms complex healthcare data into clear, actionable insights while maintaining reproducibility and clinical relevance.<br><br>**Core Expertise:**<br>🔬 Clinical trial analysis & health outcomes research<br>📈 Survival analysis & longitudinal data modeling<br>💰 Economic evaluation & cost-effectiveness analysis<br>🎯 Statistical inference & causal methods<br>📊 Risk stratification & predictive modeling<br><br>**Philosophy:** Transparency, rigor, and clinical impact. Every analysis should be reproducible, every finding defensible.<br><br>**Outside of work:** Reading health economics research, climbing, exploring statistical methods | ![Data Analysis](https://media.giphy.com/media/xTiTnJ0NxeJpEYYGCI/giphy.gif) |
+| **M.Sc. Economics & Data Analytics** \| **Clinical Data Specialist**<br><br>I specialize in the intersection of **health economics**, **clinical science**, and **statistical modeling**. My work transforms complex healthcare data into clear, actionable insights while maintaining reproducibility and clinical relevance.<br><br>**Core Expertise:**<br>🔬 Clinical analysis & health outcomes research<br>📈 Survival analysis & longitudinal data modeling<br>💰 Economic evaluation & cost-effectiveness analysis<br>🎯 Statistical inference & causal methods<br>📊 Predictive modeling<br><br>**Outside of work:** Reading health economics research, Scuba diving and motorcycles | ![Data Analysis](https://media.giphy.com/media/xTiTnJ0NxeJpEYYGCI/giphy.gif) |
 | --- | --- |
 
 ---
