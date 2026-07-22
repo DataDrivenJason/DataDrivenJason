@@ -17,6 +17,9 @@
 
 ## 🏥 Featured Clinical Data Projects
 
+| **Interactive Stroke Regression Visualizer** | **[View Live Demo](https://datadrivenjason.github.io/interactive-stroke-regression)** |
+| Interactive linear regression showing NIHSS baseline stroke severity → mRS functional outcomes. Click to animate data appearing on scatter plot. R²=0.745. | [Repository](https://github.com/DataDrivenJason/interactive-stroke-regression) |
+
 | **Clinical Trial Dropout Analysis** | **Patient Risk Stratification** |
 |---|---|
 | Survival analysis of patient dropout in Phase III oncology trials. Identifies risk factors and predicts intervention failure using Kaplan-Meier curves and Cox regression. | ![Placeholder](https://via.placeholder.com/300x200?text=Risk+Model) |
