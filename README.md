@@ -20,17 +20,6 @@
 | **Interactive Stroke Regression Visualizer** | 
 | [View Live Demo](https://datadrivenjason.github.io/interactive-stroke-regression)|
 
-| **Clinical Trial Dropout Analysis** | **Patient Risk Stratification** |
-|---|---|
-| Survival analysis of patient dropout in Phase III oncology trials. Identifies risk factors and predicts intervention failure using Kaplan-Meier curves and Cox regression. | ![Placeholder](https://via.placeholder.com/300x200?text=Risk+Model) |
-| ![Placeholder](https://via.placeholder.com/300x200?text=Survival+Analysis) | Predictive modeling to identify high-risk patients using machine learning and baseline characteristics. Achieves 0.82 AUC with clinically interpretable features. |
-| **Health Economic Evaluation** | **Longitudinal Data Analysis** |
-| ![Placeholder](https://via.placeholder.com/300x200?text=Cost-Effectiveness) | Cost-effectiveness analysis of clinical interventions. Compares incremental ratios, performs sensitivity analysis, and evaluates budget impact. |
-| Time-to-event analysis with competing risks. Models disease progression in chronic disease patients accounting for treatment effects and confounding. | ![Placeholder](https://via.placeholder.com/300x200?text=Longitudinal) |
-
-### [View all projects →](https://github.com/DataDrivenJason?tab=repositories)
-
----
 
 ## 🛠️ Tech Stack
 
